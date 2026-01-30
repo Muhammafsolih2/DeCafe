@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400..900;1,400..900&display=swap');
+@import "@fontsource/source-sans-pro/400.css";
 
 * {
     margin: 0;
@@ -133,8 +134,8 @@ a {
 }
 
 .bg-4 {
-    width: 416px;
-    height: 320px;
+    width: 300px;
+    height: 600px;
     background-image: url(./Rectangle\ 9.png);
 }
 
@@ -190,4 +191,68 @@ a {
 .downs {
     gap: 20px;
     display: flex;
+}
+
+.footer {
+    background: #432818;
+    margin-top: 100px;
+}
+
+.foot {
+    display: flex;
+    padding: 88px 0 121px 0;
+    gap: 24px;
+    font-family: "source-sans-pro";
+}
+
+.info {
+    width: 300px;
+}
+
+.info p {
+    color: #F3D5B5;
+    margin-top: 16px;
+}
+
+.contact {
+    width: 300px;
+}
+
+.contact h5 {
+    font-size: 24px;
+    color: #F3D5B5;
+}
+
+.contact a {
+    color: #F3D5B5;
+}
+
+.contact p {
+    margin: 24px 0 8px 0;
+    color: #F3D5B5;
+}
+
+.follow {
+    width: 300px;
+}
+
+.follow h5 {
+    font-size: 24px;
+    color: #F3D5B5;
+    margin-bottom: 32px;
+}
+
+.infos {
+    width: 300px;
+}
+
+.infos h5 {
+    font-size: 24px;
+    color: #F3D5B5;
+    margin-bottom: 24px;
+}
+
+.infos p {
+    color: #F3D5B5;
+    line-height: 25px;
 }
